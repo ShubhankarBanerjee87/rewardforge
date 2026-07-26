@@ -21,6 +21,14 @@ export default defineConfig({
     },
   },
   networks: {
+    hardhat: {
+      type: "edr-simulated",
+      chainType: "l1",
+    },
+    localhost: {
+      type: "http",
+      url: "http://127.0.0.1:8545",
+    },
     amoy: {
       type: "http",
       url: process.env.POLYGON_AMOY_RPC_URL || "",
