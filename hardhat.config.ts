@@ -34,5 +34,10 @@ export default defineConfig({
       url: process.env.POLYGON_AMOY_RPC_URL || "",
       accounts: process.env.PRIVATE_KEY ? [process.env.PRIVATE_KEY] : [],
     },
+  },
+  verify: {
+    etherscan: {
+      apiKey: process.env.POLYGONSCAN_API_KEY || "",
+    },
   }
 });
