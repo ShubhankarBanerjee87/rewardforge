@@ -21,9 +21,9 @@ export default defineConfig({
     },
   },
   networks: {
-    sepolia: {
+    amoy: {
       type: "http",
-      url: process.env.SEPOLIA_RPC_URL || "",
+      url: process.env.POLYGON_AMOY_RPC_URL || "",
       accounts: process.env.PRIVATE_KEY ? [process.env.PRIVATE_KEY] : [],
     },
   }
